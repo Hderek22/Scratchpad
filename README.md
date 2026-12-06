@@ -292,3 +292,4 @@ $test$
 - 2026-12-02 ⊙ Nature fact: Plants can communicate through underground fungal networks, often called the “wood wide web.”
 - 2026-12-04 ⊿ Nature fact: Coral reefs are home to about 25% of all marine life despite covering less than 1% of the ocean floor.
 - 2026-12-05 ✶ Nature fact: A single mature tree can absorb around 22 kilograms of carbon dioxide each year.
+- 2026-12-06 ☸ Nature fact: The Amazon rainforest produces about 20% of the world’s oxygen.
