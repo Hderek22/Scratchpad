@@ -318,3 +318,4 @@ $test$
 - 2026-12-29 ✶ Nature fact: A single mature tree can absorb around 22 kilograms of carbon dioxide each year.
 - 2026-12-30 ☸ Nature fact: The Amazon rainforest produces about 20% of the world’s oxygen.
 - 2026-12-31 ⟡ Nature fact: Mushrooms are actually more closely related to animals than to plants.
+- 2027-01-01 ◇ Nature fact: Some trees can share nutrients and warn each other about pests through root systems and fungi.
