@@ -319,3 +319,4 @@ $test$
 - 2026-12-30 ☸ Nature fact: The Amazon rainforest produces about 20% of the world’s oxygen.
 - 2026-12-31 ⟡ Nature fact: Mushrooms are actually more closely related to animals than to plants.
 - 2027-01-01 ◇ Nature fact: Some trees can share nutrients and warn each other about pests through root systems and fungi.
+- 2027-01-02 ⊿ Nature fact: Coral reefs are home to about 25% of all marine life despite covering less than 1% of the ocean floor.
